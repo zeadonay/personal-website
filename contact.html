@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav id="main-nav" class="container" aria-label="Main navigation">
+            <a class="logo" href="index.html" aria-label="Zeadonay - home">Z<span>.</span></a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="skills.html">Skills &amp; Education</a></li>
+                <li><a href="projects.html">Projects &amp; Achievements</a></li>
+                <li><a href="media.html">My Media &amp; Interests</a></li>
+                <li><a href="contact.html" aria-current="page">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container contact-layout">
+            <aside class="contact-card">
+                <h2 class="visually-hidden">Contact information</h2>
+                <p>Email address</p>
+                <a href="mailto:zeadonaywejebu@gmail.com">zeadonaywejebu@gmail.com</a>
+            </aside>
+
+            <div>
+                <h1 class="h-rule">Send Me a Message</h1>
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Personal Information</legend>
+                        <div class="field">
+                            <label for="fullname">Full Name *</label>
+                            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                            </div>
+                            <div class="field">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+251 9XX XXX XXX">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="website">Your Website</label>
+                            <input type="url" id="website" name="website" placeholder="https://example.com">
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Message Details</legend>
+                        <div class="field">
+                            <label for="subject">Subject *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Select a subject --</option>
+                                <option value="question">Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <span class="field-label" id="source-label">How did you find my website?</span>
+                            <div class="choices" role="radiogroup" aria-labelledby="source-label">
+                                <label for="search"><input type="radio" id="search" name="source" value="search"> Search Engine</label>
+                                <label for="social"><input type="radio" id="social" name="source" value="social"> Social Media</label>
+                                <label for="friend"><input type="radio" id="friend" name="source" value="friend"> Friend or Colleague</label>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Optional Information</legend>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="date">Preferred Contact Date</label>
+                                <input type="date" id="date" name="date">
+                            </div>
+                            <div class="field">
+                                <label for="color">Choose a Favourite Color</label>
+                                <input type="color" id="color" name="color" value="#f0502a">
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="rating">Rate My Website (1&ndash;10)</label>
+                            <input type="range" id="rating" name="rating" min="1" max="10">
+                            <div class="range-scale"><span>1 &mdash; Needs improvement</span><span>10 &mdash; Excellent</span></div>
+                        </div>
+                        <div class="field">
+                            <label class="check" for="reply"><input type="checkbox" id="reply" name="reply"> I would like a reply to my message.</label>
+                        </div>
+                    </fieldset>
+
+                    <div class="form-actions">
+                        <button class="btn btn--dark" type="submit">Submit Message &rarr;</button>
+                        <button class="btn btn--ghost" type="reset">Clear Form</button>
+                    </div>
+                    <p class="form-note">Fields marked with * are required. Your browser will check the required fields and input formats before submitting.</p>
+                </form>
+            </div>
+        </div>
+
+        <section class="connect">
+            <div class="container">
+                <h2 class="h-rule">Other Ways to Connect</h2>
+                <p>You can also connect with me through professional networks or other platforms.</p>
+                <div class="actions">
+                    <a class="link-accent" href="https://www.linkedin.com/in/zeadonaywamare">LinkedIn &rarr;</a>
+                    <a class="link-accent" href="https://github.com/zeadonay">GitHub &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Zeadonay. Personal website.</p>
+            <p><a href="contact.html">Contact Me &#8599;</a></p>
+        </div>
+    </footer>
+</body>
+</html>
