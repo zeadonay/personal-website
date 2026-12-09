@@ -469,6 +469,7 @@ th {
 th:last-child { border-right: 0; }
 td { padding: 1rem 1.1rem; border-bottom: 1px solid var(--line); }
 td:first-child { font-weight: 700; color: var(--ink); }
+.table-education td:first-child { font-weight: 400; }
 tbody tr:hover { background: rgba(240, 80, 42, 0.09); }
 
 .level {
